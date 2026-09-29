@@ -126,7 +126,7 @@ export const timeline: L<TimelineEntry[]> = {
       org: 'CyberChallenge.IT',
       role: 'Percorso formativo · Università di Ferrara',
       period: 'Feb 2026 → Mag 2026',
-      body: 'Formazione intensiva su web security, network security e sistemi Linux. Oltre 30 challenge risolte; exploit in Python per SQL injection e XSS.',
+      body: 'Formazione intensiva su web security, network security e sistemi Linux. Oltre 60 challenge risolte; exploit in Python per SQL injection e XSS.',
       tags: ['Burp Suite', 'Wireshark', 'Python', 'Linux']
     },
 	{
@@ -160,7 +160,7 @@ export const timeline: L<TimelineEntry[]> = {
       org: 'CyberChallenge.IT',
       role: 'Training programme · University of Ferrara',
       period: 'Feb 2026 → May 2026',
-      body: 'Intensive training on web security, network security and Linux systems. Over 30 challenges solved; Python exploits for SQL injection and XSS.',
+      body: 'Intensive training on web security, network security and Linux systems. Over 60 challenges solved; Python exploits for SQL injection and XSS.',
       tags: ['Burp Suite', 'Wireshark', 'Python', 'Linux']
     },
 	{
