@@ -4,9 +4,9 @@ export const defaultLocale: Locale = 'it';
 
 export const ui = {
   it: {
-    'meta.title': 'Lorenzo Gaviani — Full stack developer, Ferrara',
+    'meta.title': 'Lorenzo Gaviani — Backend, infrastruttura e cybersecurity, Ferrara',
     'meta.description':
-      'Laureato in Informatica e studente di Cybersecurity. Costruisco applicazioni full stack in Laravel, Node.js e Docker, e le metto alla prova.',
+      'Studente magistrale in Cybersecurity e borsista di ricerca a Ferrara. Servizi backend in Python, Laravel e Node.js, Linux, container e sicurezza.',
     'nav.about': 'whoami',
     'nav.projects': 'progetti',
     'nav.stack': 'stack',
@@ -18,9 +18,9 @@ export const ui = {
     'nav.openMenu': 'Apri il menu',
     'nav.closeMenu': 'Chiudi il menu',
     'hero.prompt': 'lorenzo@ferrara:~$ cat profile.md',
-    'hero.role': 'Laureato in Informatica · Studente di Cybersecurity',
+    'hero.role': 'Studente magistrale in Cybersecurity · Borsista di ricerca',
     'hero.lede':
-      'Costruisco applicazioni full stack e poi le metto alla prova.',
+      'Costruisco servizi backend e infrastrutture, poi li metto alla prova.',
     'hero.cta1': 'Guarda i progetti',
     'hero.cta2': 'Scrivimi',
     'hero.cv': 'Scarica il CV ↓',
@@ -28,9 +28,9 @@ export const ui = {
     'about.head': 'Costruisco l\u2019intero sistema, poi vado a cercare dove cede.',
     'projects.head': 'Progetti selezionati.',
     'projects.sub':
-      'Cinque file, cinque contesti diversi: web, AI, sistemi, un gioco di carte e la sicurezza. Apri un file dall\u2019albero.',
+      'Sei file, contesti diversi: web, AI, sistemi, homelab, un gioco di carte e la sicurezza. Apri un file dall\u2019albero.',
     'projects.explorer': 'EXPLORER',
-    'projects.foot1': '5 file · 4 linguaggi',
+    'projects.foot1': '6 file · 4 linguaggi',
     'projects.foot2': 'main · 0 errori',
     'projects.repo': 'Apri su GitHub ↗',
     'projects.next': 'File successivo →',
@@ -68,9 +68,9 @@ export const ui = {
     'foot.top': 'torna su ↑'
   },
   en: {
-    'meta.title': 'Lorenzo Gaviani — Full-stack developer, Ferrara',
+    'meta.title': 'Lorenzo Gaviani — Backend, infrastructure and cybersecurity, Ferrara',
     'meta.description':
-      'BSc in Computer Science, MSc student in Cybersecurity. I build full-stack applications in Laravel, Node.js and Docker, then test them from the security side.',
+      'MSc Cybersecurity student and research fellow in Ferrara. Backend services in Python, Laravel and Node.js, Linux, containers and security.',
     'nav.about': 'whoami',
     'nav.projects': 'projects',
     'nav.stack': 'stack',
@@ -82,18 +82,18 @@ export const ui = {
     'nav.openMenu': 'Open menu',
     'nav.closeMenu': 'Close menu',
     'hero.prompt': 'lorenzo@ferrara:~$ cat profile.md',
-    'hero.role': 'BSc in Computer Science · Cybersecurity student',
+    'hero.role': 'MSc Cybersecurity student · Research fellow',
     'hero.lede':
-      'I build full-stack applications and then test them from the security side.',
+      'I build backend services and infrastructure, then test them from the security side.',
     'hero.cta1': 'See the work',
     'hero.cta2': 'Get in touch',
     'hero.cv': 'Download CV ↓',
     'id.verified': 'verified',
     'about.head': 'I build the whole system, then go looking for where it gives.',
     'projects.head': 'Selected projects.',
-    'projects.sub': 'Five files, five different contexts: web, AI, systems, a card game and security. Open a file from the tree.',
+    'projects.sub': 'Six files, different contexts: web, AI, systems, a homelab, a card game and security. Open a file from the tree.',
     'projects.explorer': 'EXPLORER',
-    'projects.foot1': '5 files · 4 languages',
+    'projects.foot1': '6 files · 4 languages',
     'projects.foot2': 'main · 0 errors',
     'projects.repo': 'Open on GitHub ↗',
     'projects.next': 'Next file →',

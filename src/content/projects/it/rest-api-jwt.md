@@ -5,9 +5,10 @@ file: rest-api-jwt.js
 folder: web
 tech: Node.js
 year: "2025"
-order: 2
+order: 3
+repo: https://github.com/gvnlnz/RESTful-API
 title: "API REST con autenticazione JWT"
-tags: ["Node.js", "MySQL", "JWT", "REST"]
+tags: ["Node.js", "MySQL", "JWT", "REST", "Docker"]
 ---
 
-API RESTful in Node.js per la gestione dei dati utente, con database MySQL e query ottimizzate. Attorno all’API, un’applicazione full stack completa con autenticazione JWT.
+API RESTful in Node.js per la gestione dei dati utente, con database MySQL, autenticazione JWT e servizi containerizzati con Docker.
