@@ -108,6 +108,17 @@ export default function ProjectExplorer({ projects, strings }: { projects: Proje
             <ul className="tagrow" style={{ margin: 0 }}>
               {p.tags.map((t) => <li key={t} className="tag tag-neutral">{t}</li>)}
             </ul>
+            {p.repo && (
+              <a
+                className="btn btn-secondary"
+                href={p.repo}
+                target="_blank"
+                rel="noreferrer"
+                style={{ alignSelf: 'flex-start', fontFamily: 'var(--font-mono)', fontSize: 12, padding: '6px 11px' }}
+              >
+                {strings.repo}
+              </a>
+            )}
           </article>
         ))}
       </div>

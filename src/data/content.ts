@@ -43,12 +43,12 @@ export const phrases: L<string[]> = {
 
 export const aboutParagraphs: L<string[]> = {
   it: [
-    'Studente magistrale in Cybersecurity all’Università di Ferrara, dopo la triennale in Informatica (99/110) e un diploma in sistemi informativi aziendali. Da dicembre 2026 sono borsista di ricerca al Dipartimento di Matematica e Informatica, dove analizzo sistemi e-commerce all’interno di sistemi gestionali complessi.',
+    'Studente magistrale in Cybersecurity all’Università di Ferrara, dopo la triennale in Informatica (99/110) e un diploma in sistemi informativi aziendali. Da gennaio 2027 sono borsista di ricerca al Dipartimento di Matematica e Informatica, dove analizzo sistemi e-commerce all’interno di sistemi gestionali complessi.',
     'Da settembre 2025 ad aprile 2026 ho sviluppato, in tirocinio, un e-commerce di metalli preziosi a microservizi (Laravel, Python, MySQL, Docker) con un servizio di customer care basato su LLM locali. Nel 2026 ho completato CyberChallenge.IT: web security, network security e sistemi Linux, con oltre 30 challenge affrontate con Burp Suite, Wireshark e Docker.',
     'A casa gestisco un homelab self-hosted e, quando scrivo codice per conto mio, tendo a scendere di livello: un’implementazione del protocollo RESP utilizzato da Redis per l’encoding dei messaggi, un compressore di file, ricostruzione della libreria standard C da zero. Tutto per vedere come funzionano le cose sotto le astrazioni che uso ogni giorno.'
   ],
   en: [
-    'An MSc student in Cybersecurity at the University of Ferrara, after a BSc in Computer Science (99/110) and a diploma in business information systems. Since December 2026 I have held a research fellowship at the Department of Mathematics and Computer Science, analysing e-commerce systems within complex management systems.',
+    'An MSc student in Cybersecurity at the University of Ferrara, after a BSc in Computer Science (99/110) and a diploma in business information systems. Since January 2027 I have held a research fellowship at the Department of Mathematics and Computer Science, analysing e-commerce systems within complex management systems.',
     'From September 2025 to April 2026, as an intern, I built a precious-metals e-commerce with a microservices architecture (Laravel, Python, MySQL, Docker) and a customer-care service running local LLMs. In 2026 I completed CyberChallenge.IT: web security, network security and Linux systems, with 30+ challenges tackled using Burp Suite, Wireshark and Docker.',
     'At home I run a self-hosted homelab, and when I write code on my own time I tend to go down a level: a RESP protocol implementation (Redis encoding), a file compressor, libc functions rebuilt from scratch. All to see how things work beneath the abstractions I use every day.'
   ]
@@ -129,7 +129,7 @@ export const timeline: L<TimelineEntry[]> = {
       tag: 'HEAD · now',
       org: 'Università degli Studi di Ferrara · DMI',
       role: 'Borsista di ricerca',
-      period: 'Dic 2026 → oggi',
+      period: 'Gen 2027 → oggi',
       body: 'Borsa di ricerca assegnata tramite selezione (Sel. 06/2026/BR) dal Dipartimento di Matematica e Informatica. Tema: analisi di sistemi e-commerce all’interno di sistemi gestionali complessi.',
       tags: ['Ricerca', 'E-commerce', 'Sistemi gestionali']
     },
@@ -179,7 +179,7 @@ export const timeline: L<TimelineEntry[]> = {
       tag: 'HEAD · now',
       org: 'University of Ferrara · DMI',
       role: 'Research fellow',
-      period: 'Dec 2026 → today',
+      period: 'Jan 2027 → today',
       body: 'Research fellowship awarded through selection (Sel. 06/2026/BR) by the Department of Mathematics and Computer Science. Topic: analysis of e-commerce systems within complex management systems.',
       tags: ['Research', 'E-commerce', 'Management systems']
     },
